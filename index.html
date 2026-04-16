@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Landing Page</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <div class="logo">🚀 MyBrand</div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Features</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <!-- Mobile Menu Icon -->
+            <div class="menu-toggle">&#9776;</div>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-text">
+        <h2>Responsive Landing Page</h2>
+        <p>A clean and modern layout built with HTML and CSS.</p>
+        <a href="#" class="btn">Get Started</a>
+    </div>
+
+    <div class="hero-card">
+        <h3>✨ Features</h3>
+        <p>
+            ✔ Clean UI <br>
+            ✔ Flexible Layout <br>
+            ✔ Modern Design
+        </p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 MyBrand</p>
+
+    <div class="social-links">
+        <a href="#">Instagram</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Twitter</a>
+    </div>
+</footer>
+
+<!-- JAVASCRIPT FOR MOBILE MENU -->
+<script>
+const toggle = document.querySelector(".menu-toggle");
+const navLinks = document.querySelector(".nav-links");
+
+toggle.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+});
+</script>
+
+</body>
+</html>
